@@ -1,0 +1,10 @@
+{
+    "display_name": "正文审核修正器",
+    "version": "1.0.0",
+    "author": "多米诺",
+    "js": "index.js",
+    "css": "style.css",
+    "description": "AI生成正文后自动调用审核AI进行规则检查和修正",
+    "homePage": "",
+    "auto_update": false
+}
